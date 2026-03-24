@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroNova — AgTech Uzbekistan | From Raw to Premium</title>
+    <meta name="description" content="High-margin agro-processing from Uzbekistan. Spices, essential oils, nuts, botanicals, freeze-dried fruits. From raw commodity to premium export product.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="#hero" class="logo">
+                <svg class="logo-mark" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                    <path d="M18 3C18 3 8 10 8 20C8 26.6 12.5 32 18 34C23.5 32 28 26.6 28 20C28 10 18 3 18 3Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <path d="M18 12V26M12 18H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span>AgroNova</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#directions">Направления</a>
+                <a href="#products">Продукты</a>
+                <a href="#strategy">Стратегия</a>
+                <a href="#uzbekistan">Узбекистан</a>
+                <a href="#economics">Экономика</a>
+                <a href="#contact" class="nav-cta">Инвестировать</a>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-label" data-animate="up">
+                    <span class="pulse-dot"></span>
+                    AgTech &middot; Uzbekistan &middot; Export
+                </div>
+                <h1 data-animate="up" data-delay="80">
+                    <span>From Raw</span>
+                    <em>to Premium</em>
+                </h1>
+                <p class="hero-desc" data-animate="up" data-delay="160">
+                    Глубокая переработка агропродукции Узбекистана. Превращаем дешёвое сырьё в высокомаржинальные экспортные продукты: специи, эфирные масла, ореховые пасты, ботаникалы, сублиматы.
+                </p>
+                <div class="hero-btns" data-animate="up" data-delay="240">
+                    <a href="#directions" class="btn btn-accent">Направления</a>
+                    <a href="#economics" class="btn btn-ghost">Цифры</a>
+                </div>
+                <div class="hero-metrics" data-animate="up" data-delay="320">
+                    <div class="metric">
+                        <strong data-count="7">0</strong>
+                        <span>продуктовых линий</span>
+                    </div>
+                    <div class="metric">
+                        <strong>300-1000<small>%</small></strong>
+                        <span>маржинальность</span>
+                    </div>
+                    <div class="metric">
+                        <strong>6-12<small> мес</small></strong>
+                        <span>до первой выручки</span>
+                    </div>
+                    <div class="metric">
+                        <strong data-count="15">0</strong><strong>+</strong>
+                        <span>стран экспорта</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="up" data-delay="200">
+                <div class="hero-card-stack">
+                    <div class="float-card fc-1">
+                        <div class="fc-icon" style="--c:#E8A838">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15.1 8.3L22 9.3L17 14.1L18.2 21L12 17.8L5.8 21L7 14.1L2 9.3L8.9 8.3L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <strong>Специи</strong>
+                            <small>Зира, кориандр, куркума</small>
+                        </div>
+                    </div>
+                    <div class="float-card fc-2">
+                        <div class="fc-icon" style="--c:#10B981">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <strong>Эфирные масла</strong>
+                            <small>Зира, базилик, роза</small>
+                        </div>
+                    </div>
+                    <div class="float-card fc-3">
+                        <div class="fc-icon" style="--c:#8B5CF6">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <strong>Орехи</strong>
+                            <small>Миндаль, фисташки</small>
+                        </div>
+                    </div>
+                    <div class="float-card fc-4">
+                        <div class="fc-icon" style="--c:#EC4899">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M22 2L12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </div>
+                        <div>
+                            <strong>Сублиматы</strong>
+                            <small>Фрукты, ягоды</small>
+                        </div>
+                    </div>
+                    <div class="float-card fc-5">
+                        <div class="fc-icon" style="--c:#F59E0B">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20.4 11.05L18.3 13.15L10.85 5.7L12.95 3.6C14.73 1.82 17.63 1.82 19.4 3.6L20.4 4.6C22.18 6.37 22.18 9.27 20.4 11.05Z" stroke="currentColor" stroke-width="1.5"/><path d="M18.3 13.15L8.9 22.55H3.45V17.1L12.85 7.7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <strong>Экстракт солодки</strong>
+                            <small>Фарма-грейд</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+        </div>
+    </section>
+
+    <!-- Directions / Tiers -->
+    <section class="directions" id="directions">
+        <div class="container">
+            <div class="sh" data-animate="up">
+                <span class="sh-tag">Направления</span>
+                <h2>Три уровня. Одна экосистема.</h2>
+                <p class="sh-desc">Стратегия запуска от проверенных low-risk продуктов к высокотехнологичным с максимальной маржой.</p>
+            </div>
+
+            <div class="tiers">
+                <!-- Tier 1 -->
+                <div class="tier" data-animate="up">
+                    <div class="tier-head">
+                        <div class="tier-badge tier-1">Tier 1</div>
+                        <div class="tier-meta">
+                            <span class="tier-risk low">Низкий риск</span>
+                            <span class="tier-time">Запуск: 1-3 мес</span>
+                        </div>
+                    </div>
+                    <h3>Быстрый старт</h3>
+                    <p>Проверенные технологии, мгновенная выручка, минимальный CAPEX. Генерируют cash flow для масштабирования.</p>
+                    <div class="tier-products">
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(232,168,56,0.1); color: #E8A838">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L17 10H24L18.5 14.5L20.5 22L14 17.5L7.5 22L9.5 14.5L4 10H11L14 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Специи</h4>
+                                <p>Помол, блендирование, упаковка. Зира, кориандр, куркума, смеси.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $30-50K</span>
+                                    <span>Маржа 200-400%</span>
+                                    <span>ROI 6-12 мес</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(16,185,129,0.1); color: #10B981">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C14 4 6 9 6 16C6 20.4 9.6 24 14 24C18.4 24 22 20.4 22 16C22 9 14 4 14 4Z" stroke="currentColor" stroke-width="1.5"/><path d="M14 12V20M10 16H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Эфирные масла</h4>
+                                <p>Паровая дистилляция. Масло зиры, базилика, мяты, шалфея, розы.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $15-30K</span>
+                                    <span>Маржа 300-800%</span>
+                                    <span>ROI 8-14 мес</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(236,72,153,0.1); color: #EC4899">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M8 24V12L14 8L20 12V24" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M4 24H24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="11" y="16" width="6" height="8" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Фиточаи и сборы</h4>
+                                <p>Сушка, блендирование, фасовка. Горные травы, функциональные бленды.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $20-40K</span>
+                                    <span>Маржа 200-500%</span>
+                                    <span>ROI 6-12 мес</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="tier" data-animate="up" data-delay="100">
+                    <div class="tier-head">
+                        <div class="tier-badge tier-2">Tier 2</div>
+                        <div class="tier-meta">
+                            <span class="tier-risk medium">Средний риск</span>
+                            <span class="tier-time">Запуск: 3-6 мес</span>
+                        </div>
+                    </div>
+                    <h3>Масштабирование</h3>
+                    <p>Доказанные технологии с более высоким CAPEX. Запускаются на прибыль от Tier 1.</p>
+                    <div class="tier-products">
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(139,92,246,0.1); color: #8B5CF6">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Переработка орехов</h4>
+                                <p>Очистка, бланширование, нарезка, мука, паста, снеки. Миндаль, фисташки, грецкий.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $80-150K</span>
+                                    <span>Маржа 150-400%</span>
+                                    <span>ROI 1.5-2 года</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(245,158,11,0.1); color: #F59E0B">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 22L10 6H18L22 22H6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Экстракт солодки</h4>
+                                <p>Водная/спиртовая экстракция глицирризиновой кислоты. Фарма и пищевой грейд.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $100-300K</span>
+                                    <span>Маржа 200-500%</span>
+                                    <span>ROI 1.5-3 года</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(59,130,246,0.1); color: #3B82F6">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="8" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4 12H24" stroke="currentColor" stroke-width="1.5"/><path d="M10 6V8M18 6V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Сублимация фруктов</h4>
+                                <p>Freeze-dry абрикос, вишня, дыня, хурма. Срок хранения 2-5 лет, маржа до 1000%.</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $150-400K</span>
+                                    <span>Маржа 300-1000%</span>
+                                    <span>ROI 2-3 года</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="tier" data-animate="up" data-delay="200">
+                    <div class="tier-head">
+                        <div class="tier-badge tier-3">Tier 3</div>
+                        <div class="tier-meta">
+                            <span class="tier-risk high">R&D</span>
+                            <span class="tier-time">Пилот: Год 2-3</span>
+                        </div>
+                    </div>
+                    <h3>Инновации</h3>
+                    <p>High-tech направления на прибыль от Tier 1-2. Максимальная маржинальность, но требуют валидации.</p>
+                    <div class="tier-products">
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(6,182,212,0.1); color: #06B6D4">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M14 8V14L18 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Спирулина</h4>
+                                <p>Open raceway ponds. Порошок, таблетки, фикоцианин ($500-2000/кг).</p>
+                                <div class="tp-tags">
+                                    <span>CAPEX $80-200K</span>
+                                    <span>Маржа 300-800%</span>
+                                    <span>Доказано в мире</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tp">
+                            <div class="tp-icon" style="background: rgba(220,38,38,0.1); color: #DC2626">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C14 4 10 8 10 13C10 16 12 19 14 22C16 19 18 16 18 13C18 8 14 4 14 4Z" stroke="currentColor" stroke-width="1.5"/><path d="M8 7C8 7 6 11 8 16C9 19 11 20 14 22" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><path d="M20 7C20 7 22 11 20 16C19 19 17 20 14 22" stroke="currentColor" stroke-width="1.5" opacity="0.5"/></svg>
+                            </div>
+                            <div class="tp-info">
+                                <h4>Indoor-шафран</h4>
+                                <p>Вертикальная ферма, роботизированный сбор. R&D пилот на 10-20 лотков.</p>
+                                <div class="tp-tags">
+                                    <span>Пилот $10-15K</span>
+                                    <span>Маржа до 600%</span>
+                                    <span>Требует валидации</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products showcase -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="sh" data-animate="up">
+                <span class="sh-tag">Продукты</span>
+                <h2>Цепочка создания стоимости</h2>
+                <p class="sh-desc">Каждый продукт проходит от дешёвого сырья к премиальному экспортному товару</p>
+            </div>
+
+            <div class="value-chains" data-animate="up">
+                <!-- Chain 1: Spices -->
+                <div class="chain">
+                    <div class="chain-title">
+                        <h4>Специи</h4>
+                    </div>
+                    <div class="chain-steps">
+                        <div class="chain-step raw">
+                            <span class="cs-label">Сырьё</span>
+                            <span class="cs-product">Зира (семена)</span>
+                            <span class="cs-price">$3-5/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step mid">
+                            <span class="cs-label">Обработка</span>
+                            <span class="cs-product">Молотая зира</span>
+                            <span class="cs-price">$10-15/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step premium">
+                            <span class="cs-label">Премиум</span>
+                            <span class="cs-product">Смеси в бренде</span>
+                            <span class="cs-price">$20-50/кг</span>
+                        </div>
+                        <div class="chain-multi">x4-10</div>
+                    </div>
+                </div>
+                <!-- Chain 2: Essential Oils -->
+                <div class="chain">
+                    <div class="chain-title"><h4>Эфирные масла</h4></div>
+                    <div class="chain-steps">
+                        <div class="chain-step raw">
+                            <span class="cs-label">Сырьё</span>
+                            <span class="cs-product">Базилик (свежий)</span>
+                            <span class="cs-price">$0.5-1/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step mid">
+                            <span class="cs-label">Дистилляция</span>
+                            <span class="cs-product">Эфирное масло</span>
+                            <span class="cs-price">$30-80/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step premium">
+                            <span class="cs-label">Премиум</span>
+                            <span class="cs-product">Розовое масло</span>
+                            <span class="cs-price">$3,000-8,000/кг</span>
+                        </div>
+                        <div class="chain-multi">x60-8000</div>
+                    </div>
+                </div>
+                <!-- Chain 3: Nuts -->
+                <div class="chain">
+                    <div class="chain-title"><h4>Орехи</h4></div>
+                    <div class="chain-steps">
+                        <div class="chain-step raw">
+                            <span class="cs-label">Сырьё</span>
+                            <span class="cs-product">Миндаль в скорлупе</span>
+                            <span class="cs-price">$2-4/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step mid">
+                            <span class="cs-label">Обработка</span>
+                            <span class="cs-product">Бланшированный</span>
+                            <span class="cs-price">$12-18/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step premium">
+                            <span class="cs-label">Премиум</span>
+                            <span class="cs-product">Миндальная паста</span>
+                            <span class="cs-price">$20-40/кг</span>
+                        </div>
+                        <div class="chain-multi">x5-10</div>
+                    </div>
+                </div>
+                <!-- Chain 4: Licorice -->
+                <div class="chain">
+                    <div class="chain-title"><h4>Солодка</h4></div>
+                    <div class="chain-steps">
+                        <div class="chain-step raw">
+                            <span class="cs-label">Сырьё</span>
+                            <span class="cs-product">Корень солодки</span>
+                            <span class="cs-price">$0.5-1.5/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step mid">
+                            <span class="cs-label">Экстракция</span>
+                            <span class="cs-product">Экстракт (пищевой)</span>
+                            <span class="cs-price">$15-50/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step premium">
+                            <span class="cs-label">Фарма</span>
+                            <span class="cs-product">Глицирризин</span>
+                            <span class="cs-price">$100-300/кг</span>
+                        </div>
+                        <div class="chain-multi">x30-200</div>
+                    </div>
+                </div>
+                <!-- Chain 5: Freeze-dry -->
+                <div class="chain">
+                    <div class="chain-title"><h4>Сублиматы</h4></div>
+                    <div class="chain-steps">
+                        <div class="chain-step raw">
+                            <span class="cs-label">Сырьё</span>
+                            <span class="cs-product">Клубника свежая</span>
+                            <span class="cs-price">$1-2/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step mid">
+                            <span class="cs-label">Сублимация</span>
+                            <span class="cs-product">Freeze-dried</span>
+                            <span class="cs-price">$30-50/кг</span>
+                        </div>
+                        <div class="chain-arrow"></div>
+                        <div class="chain-step premium">
+                            <span class="cs-label">B2C</span>
+                            <span class="cs-product">Снеки, смузи-миксы</span>
+                            <span class="cs-price">$50-80/кг</span>
+                        </div>
+                        <div class="chain-multi">x25-80</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategy -->
+    <section class="strategy" id="strategy">
+        <div class="container">
+            <div class="sh" data-animate="up">
+                <span class="sh-tag">Стратегия</span>
+                <h2>Roadmap: 3 года до полной экосистемы</h2>
+            </div>
+            <div class="timeline" data-animate="up">
+                <div class="tl-line"></div>
+                <div class="tl-item">
+                    <div class="tl-marker">
+                        <span>Q1</span>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-phase">Год 1 &middot; Фаза 1</div>
+                        <h4>Запуск Tier 1</h4>
+                        <ul>
+                            <li>Линия помола и фасовки специй</li>
+                            <li>Дистилляционная установка для эфирных масел</li>
+                            <li>Сушильная камера для фиточаёв</li>
+                            <li>Первые экспортные контракты</li>
+                        </ul>
+                        <div class="tl-invest">Инвестиция: $60-80K</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-marker"><span>Q3</span></div>
+                    <div class="tl-card">
+                        <div class="tl-phase">Год 1 &middot; Фаза 2</div>
+                        <h4>Масштаб + экспорт</h4>
+                        <ul>
+                            <li>Сертификация ISO 22000 / HACCP</li>
+                            <li>Выход на маркетплейсы (Alibaba B2B, Amazon)</li>
+                            <li>Расширение ассортимента смесей</li>
+                            <li>Прибыль от Tier 1: $40-80K/год</li>
+                        </ul>
+                        <div class="tl-invest">Cash flow positive</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-marker"><span>Y2</span></div>
+                    <div class="tl-card">
+                        <div class="tl-phase">Год 2</div>
+                        <h4>Запуск Tier 2</h4>
+                        <ul>
+                            <li>Ореховая линия ИЛИ экстракция солодки</li>
+                            <li>Сублимационная установка (опционально)</li>
+                            <li>Общие каналы сбыта с Tier 1</li>
+                            <li>Начало R&D: пилот шафрана на 20 лотков</li>
+                        </ul>
+                        <div class="tl-invest">Инвестиция из прибыли Tier 1</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-marker"><span>Y3</span></div>
+                    <div class="tl-card">
+                        <div class="tl-phase">Год 3+</div>
+                        <h4>Полная экосистема</h4>
+                        <ul>
+                            <li>7 продуктовых линий работают параллельно</li>
+                            <li>Экспорт в 15+ стран</li>
+                            <li>Tier 3: спирулина и/или indoor-шафран (если пилот подтвердил)</li>
+                            <li>Собственный бренд на международном рынке</li>
+                        </ul>
+                        <div class="tl-invest">Выручка: $500K-1M/год</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Uzbekistan -->
+    <section class="uzbekistan" id="uzbekistan">
+        <div class="container">
+            <div class="sh" data-animate="up">
+                <span class="sh-tag">Локация</span>
+                <h2>Почему Узбекистан</h2>
+            </div>
+            <div class="uz-grid" data-animate="up">
+                <div class="uz-card">
+                    <div class="uz-num">$0.03</div>
+                    <h4>Электроэнергия / кВтч</h4>
+                    <p>Одна из самых низких в мире. Производство энергоёмких продуктов (сублимация, экстракция) экономически выгодно.</p>
+                </div>
+                <div class="uz-card">
+                    <div class="uz-num">34M</div>
+                    <h4>Население</h4>
+                    <p>Молодая рабочая сила. Агрономические традиции. Растущий внутренний рынок.</p>
+                </div>
+                <div class="uz-card">
+                    <div class="uz-num">Top 5</div>
+                    <h4>Мировой производитель</h4>
+                    <p>Хлопок, солодка, шёлк, сухофрукты, орехи. Сырьевая база для переработки уже есть.</p>
+                </div>
+                <div class="uz-card">
+                    <div class="uz-num">SEZ</div>
+                    <h4>Свободные экономические зоны</h4>
+                    <p>Налоговые каникулы до 10 лет. Упрощённый экспорт. Программы господдержки AgTech.</p>
+                </div>
+                <div class="uz-card">
+                    <div class="uz-num">Hub</div>
+                    <h4>Логистический хаб</h4>
+                    <p>Центр Шёлкового пути. Прямой доступ: Россия, Китай, ОАЭ, Турция, ЕС по железной дороге.</p>
+                </div>
+                <div class="uz-card">
+                    <div class="uz-num">USAID</div>
+                    <h4>Международная поддержка</h4>
+                    <p>Гранты GIZ, USAID, UNDP, EBRD для агро-инноваций. Техническая помощь и со-финансирование.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economics -->
+    <section class="economics" id="economics">
+        <div class="container">
+            <div class="sh" data-animate="up">
+                <span class="sh-tag">Экономика</span>
+                <h2>Инвестиционные пакеты</h2>
+            </div>
+            <div class="packages" data-animate="up">
+                <div class="pkg">
+                    <div class="pkg-name">Starter</div>
+                    <div class="pkg-price">$80K</div>
+                    <div class="pkg-desc">Tier 1 только</div>
+                    <ul>
+                        <li>Специи + эфирные масла</li>
+                        <li>Фиточаи и сборы</li>
+                        <li>Базовая сертификация</li>
+                        <li>Локальный + СНГ рынок</li>
+                    </ul>
+                    <div class="pkg-metrics">
+                        <div><span>Выручка (Год 1)</span><strong>$80-120K</strong></div>
+                        <div><span>Окупаемость</span><strong>8-14 мес</strong></div>
+                        <div><span>ROI (Год 3)</span><strong>180-250%</strong></div>
+                    </div>
+                    <a href="#contact" class="btn btn-ghost btn-sm">Подробнее</a>
+                </div>
+                <div class="pkg pkg-featured">
+                    <div class="pkg-badge">Recommended</div>
+                    <div class="pkg-name">Growth</div>
+                    <div class="pkg-price">$250K</div>
+                    <div class="pkg-desc">Tier 1 + Tier 2</div>
+                    <ul>
+                        <li>Всё из Starter</li>
+                        <li>Ореховая переработка</li>
+                        <li>Экстракция солодки</li>
+                        <li>ISO 22000 + HACCP</li>
+                        <li>Экспорт ЕС/ОАЭ/США</li>
+                    </ul>
+                    <div class="pkg-metrics">
+                        <div><span>Выручка (Год 2)</span><strong>$300-500K</strong></div>
+                        <div><span>Окупаемость</span><strong>12-18 мес</strong></div>
+                        <div><span>ROI (Год 3)</span><strong>250-400%</strong></div>
+                    </div>
+                    <a href="#contact" class="btn btn-accent btn-sm">Инвестировать</a>
+                </div>
+                <div class="pkg">
+                    <div class="pkg-name">Ecosystem</div>
+                    <div class="pkg-price">$600K+</div>
+                    <div class="pkg-desc">Tier 1 + 2 + 3</div>
+                    <ul>
+                        <li>Всё из Growth</li>
+                        <li>Сублимационная линия</li>
+                        <li>Спирулина / indoor-шафран</li>
+                        <li>R&D лаборатория</li>
+                        <li>Собственный бренд</li>
+                        <li>15+ стран экспорта</li>
+                    </ul>
+                    <div class="pkg-metrics">
+                        <div><span>Выручка (Год 3)</span><strong>$700K-1.2M</strong></div>
+                        <div><span>Окупаемость</span><strong>18-24 мес</strong></div>
+                        <div><span>ROI (Год 3)</span><strong>300-500%</strong></div>
+                    </div>
+                    <a href="#contact" class="btn btn-ghost btn-sm">Подробнее</a>
+                </div>
+            </div>
+
+            <!-- Export map -->
+            <div class="export-section" data-animate="up">
+                <h3>Экспортные рынки</h3>
+                <div class="export-grid">
+                    <div class="export-item">
+                        <div class="ei-flag">RU</div>
+                        <span>Россия / СНГ</span>
+                        <small>Специи, орехи, сублиматы</small>
+                    </div>
+                    <div class="export-item">
+                        <div class="ei-flag">EU</div>
+                        <span>Европейский союз</span>
+                        <small>Эфирные масла, солодка, орехи</small>
+                    </div>
+                    <div class="export-item">
+                        <div class="ei-flag">UAE</div>
+                        <span>ОАЭ / Ближний Восток</span>
+                        <small>Специи, орехи, шафран</small>
+                    </div>
+                    <div class="export-item">
+                        <div class="ei-flag">CN</div>
+                        <span>Китай</span>
+                        <small>Солодка, сухофрукты</small>
+                    </div>
+                    <div class="export-item">
+                        <div class="ei-flag">US</div>
+                        <span>США</span>
+                        <small>Сублиматы, specialty foods</small>
+                    </div>
+                    <div class="export-item">
+                        <div class="ei-flag">JP</div>
+                        <span>Япония / Корея</span>
+                        <small>Фарма-грейд экстракты</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrap" data-animate="up">
+                <div class="contact-left">
+                    <span class="sh-tag">Контакт</span>
+                    <h2>Давайте строить вместе</h2>
+                    <p>Ищем инвесторов, технологических партнёров, агрономов и дистрибьюторов для создания крупнейшего агро-перерабатывающего хаба в Центральной Азии.</p>
+                    <div class="contact-links">
+                        <div class="cl">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 5L10 11L18 5M4 15H16C17.1 15 18 14.1 18 13V5C18 3.9 17.1 3 16 3H4C2.9 3 2 3.9 2 5V13C2 14.1 2.9 15 4 15Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            invest@agronova.uz
+                        </div>
+                        <div class="cl">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1C5.6 1 2 4.6 2 9C2 14 10 19 10 19C10 19 18 14 18 9C18 4.6 14.4 1 10 1ZM10 11.5C8.6 11.5 7.5 10.4 7.5 9C7.5 7.6 8.6 6.5 10 6.5C11.4 6.5 12.5 7.6 12.5 9C12.5 10.4 11.4 11.5 10 11.5Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            Ташкент, Узбекистан
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="fg">
+                        <input type="text" name="name" required placeholder="Ваше имя">
+                    </div>
+                    <div class="fg">
+                        <input type="email" name="email" required placeholder="Email">
+                    </div>
+                    <div class="fg">
+                        <select name="interest" required>
+                            <option value="" disabled selected>Интерес</option>
+                            <option>Инвестиции</option>
+                            <option>Партнёрство</option>
+                            <option>Дистрибуция</option>
+                            <option>Закупка продукции</option>
+                            <option>Консалтинг</option>
+                        </select>
+                    </div>
+                    <div class="fg">
+                        <textarea name="message" rows="4" placeholder="Сообщение" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-accent btn-full">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <svg class="logo-mark" width="28" height="28" viewBox="0 0 36 36" fill="none">
+                        <path d="M18 3C18 3 8 10 8 20C8 26.6 12.5 32 18 34C23.5 32 28 26.6 28 20C28 10 18 3 18 3Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M18 12V26M12 18H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>AgroNova</span>
+                </a>
+                <p>High-margin agro-processing from Uzbekistan. From raw commodity to premium export product.</p>
+            </div>
+            <div class="footer-cols">
+                <div>
+                    <h5>Продукты</h5>
+                    <a href="#directions">Специи</a>
+                    <a href="#directions">Эфирные масла</a>
+                    <a href="#directions">Орехи</a>
+                    <a href="#directions">Экстракты</a>
+                    <a href="#directions">Сублиматы</a>
+                </div>
+                <div>
+                    <h5>Компания</h5>
+                    <a href="#strategy">Стратегия</a>
+                    <a href="#uzbekistan">Локация</a>
+                    <a href="#economics">Инвестиции</a>
+                    <a href="#contact">Контакт</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; 2026 AgroNova. Tashkent, Uzbekistan.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
